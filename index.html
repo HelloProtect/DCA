@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="UTF-8">
+<title>Redirect</title>
+
+<script>
+(function() {
+  var hash = window.location.hash.substring(1);
+
+  var routes = {
+    "125": "https://giannioff.github.io/Anniv/HomeV2.html",
+    "200": "https://google.com",
+    "300": "https://youtube.com"
+  };
+
+  if (routes[hash]) {
+    window.location.replace(routes[hash]);
+  }
+})();
+</script>
+
+</head>
+<body></body>
+</html>
